@@ -22,12 +22,3 @@ Currently, I work in a fully serverless environment focused on AWS, leveraging s
 📌 **GitHub:** [github.com/lucas-eedu](https://github.com/lucas-eedu)  
 💼 **LinkedIn:** [linkedin.com/in/lucas-eduardo](https://www.linkedin.com/in/lucas-eduardo/)  
 ✉️ **E-mail:** [lucas01.dev@gmail.com](mailto:lucas01.dev@gmail.com)
-
-
-##  Stats
-<div align="center">
-    <a href="https://github.com/lucas-eedu">
-        <img width="400em" height="180em" src="https://github-readme-stats.vercel.app/api?username=lucas-eedu&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
-        <img width="400em" height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lucas-eedu&layout=compact&langs_count=7&theme=tokyonight"/>
-    </a>
-</div>
