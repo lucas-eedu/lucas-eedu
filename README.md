@@ -1,24 +1,26 @@
-## 👋 About
+## About
 
-With over 9 years of experience as a Software Engineer, I’ve developed scalable, secure, and high-performance systems across multiple industries. My journey in technology began at 15, turning a personal passion into a professional mission: creating impactful digital solutions through clean architecture and automation.
+Software Engineer with over 9 years of experience building digital products, focused on backend and distributed systems.
 
-Currently, I work in a fully serverless environment focused on AWS, leveraging services like Lambda, API Gateway, DynamoDB, S3, SQS, CloudWatch, and EC2. I specialize in designing and maintaining multi-tenant architectures that process large-scale data with resilience and efficiency.
+I work mainly with Node.js, TypeScript, Go and C#/.NET, with solid experience in AWS and in relational and NoSQL databases. I like building systems that are reliable, secure and easy to evolve, and I value automated testing and good engineering practices.
 
-### 💻 I have a solid background in:
+In my daily work, I use AI in a structured way: I coordinate autonomous agents working in parallel, with well-defined tasks, review of every delivery and quality standards.
 
-- **Back-End:** Node, TypeScript, GO, PHP | Frameworks: Express, AdonisJS, Laravel, Symfony, NestJS  
-- **Front-End:** React, Angular, Next, Styled-Components, Tailwind CSS
-- **Databases:** MySQL, PostgreSQL, Redis, MongoDB, DynamoDB
-- **CI/CD & DevOps:** CircleCI, Serverless Framework, Docker, Terraform/OpenmTofu, environment automation, infrastructure-as-code
-- **Quality & Documentation:** Jest (unit/integration tests), Zod validation, Swagger (OpenAPI), and strict TypeScript typing 
+### Tech
 
-### 🎯 Core Interests
+- **Back-end:** Node.js, TypeScript, Go, C# / .NET, PHP, Python · Express, NestJS, ASP.NET Minimal API, Laravel, Symfony
+- **Front-end:** React, Next.js, Vite, Tailwind CSS
+- **Databases:** PostgreSQL, DynamoDB, MongoDB, MySQL, Redis
+- **Architecture:** event-driven systems, microservices, modular monolith, hexagonal architecture, multi-tenancy
+- **Cloud & DevOps:** AWS, Terraform / OpenTofu, Serverless Framework, GitHub Actions, CircleCI, Docker
+- **Quality:** TDD, unit, integration, E2E and mutation testing · Jest, Vitest, xUnit, Playwright
 
-- Serverless Architectures & Cloud Computing (AWS)  
-- Scalable Systems Design & Performance Optimization  
-- Automation, CI/CD & DevOps Best Practices  
-- Software Quality, Testing & Maintainability
+### Interests
 
-📌 **GitHub:** [github.com/lucas-eedu](https://github.com/lucas-eedu)  
-💼 **LinkedIn:** [linkedin.com/in/lucas-eduardo](https://www.linkedin.com/in/lucas-eduardo/)  
-✉️ **E-mail:** [lucas01.dev@gmail.com](mailto:lucas01.dev@gmail.com)
+- Distributed systems and event-driven architectures
+- Serverless architectures and cloud computing
+- Performance and optimization
+- Generative AI applied to software development
+- Code quality, testing and maintainability
+
+**LinkedIn:** [linkedin.com/in/lucas-eduardo](https://www.linkedin.com/in/lucas-eduardo/) · **E-mail:** [lucas01.dev@gmail.com](mailto:lucas01.dev@gmail.com)
